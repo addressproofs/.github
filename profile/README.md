@@ -1,6 +1,7 @@
 # AddressProofs
 
-**Proof that a customer controls a self-hosted crypto address.**
+**Non-custodial address proof for crypto:** verify that a customer controls their
+self-hosted wallet.
 
 When a customer withdraws to, or deposits from, a wallet they say is their own,
 AddressProofs collects the proof and keeps the evidence:
